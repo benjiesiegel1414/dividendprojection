@@ -34,7 +34,7 @@ const FOOTER = `<footer>
   <div class="wrap">
     <div class="foot-row">
       <nav aria-label="Site">
-        <a href="/">Calculator</a><a href="/etf/">ETFs</a><a href="/blog/">Blog</a><a href="/about">About</a><a href="/disclaimer">Disclaimer</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:Business@TopDividendETFs.com">Contact</a>
+        <a href="/">Calculator</a><a href="/etf/">ETFs</a><a href="/blog/">Blog</a><a href="/about">About</a><a href="/disclaimer">Disclaimer</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/advertise">Advertise</a><a href="mailto:Business@TopDividendETFs.com">Contact</a>
       </nav>
       <nav aria-label="Network">
         <a href="https://topdividendetfs.com/" target="_blank" rel="noopener">TopDividendETFs</a><a href="https://topdividendetfspro.com/" target="_blank" rel="noopener">PRO Terminal</a><a href="https://weeklyetfs.com/" target="_blank" rel="noopener">WeeklyETFs</a><a href="https://monthlyetfs.com/" target="_blank" rel="noopener">MonthlyETFs</a> <a href="https://topetfs.com/" target="_blank" rel="noopener">TopETFs</a>
